@@ -1,0 +1,13 @@
+atributo,tipo
+Age recode with <1 year olds,ordinal
+Sex,nominal
+"Race recode (White, Black, Other)",nominal
+Histologic Type ICD-O-3,nominal
+Grade Recode (thru 2017),ordinal
+Primary Site,nominal
+"Derived AJCC T, 7th ed (2010-2015)",nominal
+"Derived AJCC N, 7th ed (2010-2015)",nominal
+CS tumor size (2004-2015),ordinal
+CEA Pretreatment Interpretation Recode (2010+),nominal
+Tumor Deposits Recode (2010+),nominal
+Marital status at diagnosis,nominal
