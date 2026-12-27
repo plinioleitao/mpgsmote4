@@ -1,0 +1,48 @@
+{
+  "id_configuracao": "param_02_conservadora_misto",
+  "scenarios": [
+    "misto"
+  ],
+  "strategies": {
+    "misto": [
+      "original",
+      "smotenc",
+      "mpg_smotenc"
+    ]
+  },
+  "classifiers": [
+    "LR",
+    "SGD",
+    "KNN",
+    "SVM",
+    "DT",
+    "RF",
+    "ET",
+    "XGB",
+    "CAT"
+  ],
+  "mpg": {
+    "Sobreposicao": 0,
+    "K": 8,
+    "kmeans_n_init": 15,
+    "kmeans_max_iter": 400,
+    "gamma_V": 0.35,
+    "gamma_A": 0.55,
+    "alpha": 0.4,
+    "peso_verde": 3.0,
+    "peso_amarelo": 1.0,
+    "k_neighbors": 5,
+    "rho": 0.6,
+    "beta": 40,
+    "percentil_p": 80,
+    "vdm_q": 1,
+    "peso_nominal": 1.0,
+    "baselines_igualar_mpg": false,
+    "tau_min": 0.55
+  },
+  "validation": {
+    "n_splits": 10,
+    "shuffle": true
+  },
+  "random_state": 42
+}
